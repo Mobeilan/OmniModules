@@ -1,0 +1,21 @@
+{
+  "SchemaVersion": 1,
+  "Modules": [
+    {
+      "InternalName": "SubmarineQueueModule",
+      "Author": "Mobeilan",
+      "RepositoryURL": "https://github.com/Mobeilan/OmniModules",
+      "Version": "1.2.10.0",
+      "ApiVersion": 1,
+      "MinimumOmniVersion": "1.1.8.2",
+      "File": "Modules/SubmarineQueueModule.dll",
+      "Sha256": "C4CF0A617794F7F76B2A0AFE459F36AA07674FF3B096B2A45C87E75D0FEBCD8D",
+      "Localization": {
+        "Source": {
+          "Title": "收艇队列",
+          "Description": "按勾选顺序登录角色，收取已返航的潜水艇并按原航线再次出发。全部结束后可停在当前角色、返回角色选择或关闭游戏。"
+        }
+      }
+    }
+  ]
+}
