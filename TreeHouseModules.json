@@ -9,7 +9,7 @@
       "ApiVersion": 1,
       "MinimumOmniVersion": "1.1.8.2",
       "File": "Modules/SubmarineQueueModule.dll",
-      "Sha256": "769F3804B58DD06C3CF49D4C9AEFE92DC0BEB863CB737A830B90DFDE9B1CBDAF",
+      "Sha256": "6EDD59A66789FC79547C20AA9B1BF973F46BACD9B8022CA3A494A756DC3EC665",
       "Localization": {
         "Source": {
           "Title": "收艇队列",
