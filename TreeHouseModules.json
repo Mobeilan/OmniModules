@@ -8,8 +8,8 @@
       "Version": "1.2.12.0",
       "ApiVersion": 1,
       "MinimumOmniVersion": "1.1.8.2",
-      "File": "Modules/SubmarineQueueModule.cs",
-      "Sha256": "B7AD71557F824E825AA15E746BD208687D0540E185F9240B7B807FCC8004D494",
+      "File": "Modules/1.2.12.0/SubmarineQueueModule.dll",
+      "Sha256": "D1CC540684466FB26B3FFED118994D5FDB4768C62A33008A750B43B8F6F6E834",
       "Localization": {
         "Source": {
           "Title": "收艇队列",
