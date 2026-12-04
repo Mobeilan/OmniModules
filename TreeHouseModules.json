@@ -5,11 +5,11 @@
       "InternalName": "SubmarineQueueModule",
       "Author": "Mobeilan",
       "RepositoryURL": "https://github.com/Mobeilan/OmniModules",
-      "Version": "1.2.12.0",
+      "Version": "1.2.12.1",
       "ApiVersion": 1,
       "MinimumOmniVersion": "1.1.8.2",
-      "File": "Modules/1.2.12.0/SubmarineQueueModule.dll",
-      "Sha256": "D1CC540684466FB26B3FFED118994D5FDB4768C62A33008A750B43B8F6F6E834",
+      "File": "Modules/1.2.12.1/SubmarineQueueModule.dll",
+      "Sha256": "47F9A222CFFE991EDBCFBF59ABBF849239AC792AF0298E573B15818C100560D2",
       "Localization": {
         "Source": {
           "Title": "收艇队列",
