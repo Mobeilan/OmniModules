@@ -5,15 +5,15 @@
       "InternalName": "SubmarineQueueModule",
       "Author": "Mobeilan",
       "RepositoryURL": "https://github.com/Mobeilan/OmniModules",
-      "Version": "1.2.12.1",
+      "Version": "1.2.13.0",
       "ApiVersion": 1,
       "MinimumOmniVersion": "1.1.8.2",
-      "File": "Modules/1.2.12.1/SubmarineQueueModule.dll",
-      "Sha256": "47F9A222CFFE991EDBCFBF59ABBF849239AC792AF0298E573B15818C100560D2",
+      "File": "Modules/1.2.13.0/SubmarineQueueModule.dll",
+      "Sha256": "94C35CEC42A4623762D6E873970AED9AFBAAEC12B24CF9522D9217733508C761",
       "Localization": {
         "Source": {
           "Title": "收艇队列",
-          "Description": "按勾选顺序登录角色，收取已返航的潜水艇并按原航线再次出发。全部结束后可停在当前角色、返回角色选择或关闭游戏。"
+          "Description": "按勾选顺序登录角色，收取已返航的潜水艇并按原航线再次出发。列表里删除过的角色不会再自动出现。全部结束后可停在当前角色、返回角色选择或关闭游戏。"
         }
       }
     }
