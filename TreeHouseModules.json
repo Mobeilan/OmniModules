@@ -5,15 +5,15 @@
       "InternalName": "SubmarineQueueModule",
       "Author": "Mobeilan",
       "RepositoryURL": "https://github.com/Mobeilan/OmniModules",
-      "Version": "1.3.4.0",
+      "Version": "1.3.5.0",
       "ApiVersion": 1,
       "MinimumOmniVersion": "1.1.8.2",
-      "File": "Modules/1.3.4.0/SubmarineQueueModule.dll",
-      "Sha256": "516CE76886A8FF84F188BD73AA02FBAC679A5CE3D2D02FE5DC4C5EB703C597A5",
+      "File": "Modules/1.3.5.0/SubmarineQueueModule.dll",
+      "Sha256": "1F7B075526C2A703D937025C66F7D20B72088E9CC669DE940FA18528946095DD",
       "Localization": {
         "Source": {
           "Title": "收艇队列",
-          "Description": "按勾选顺序登录角色，收取已返航的潜水艇并按原航线再次出发。队列进行时会临时关闭 YesAlready，结束后恢复。列表里删除过的角色不会再自动出现。全部结束后可停在当前角色、返回角色选择或关闭游戏。"
+          "Description": "按勾选顺序登录角色，收取已返航的潜水艇并按原航线再次出发。工房内收取、修理和再次出发改为发包，不打开航行面板。队列进行时会临时关闭 YesAlready，结束后恢复。隐藏的角色可在折叠栏恢复。全部结束后可停在当前角色、返回角色选择或关闭游戏。"
         }
       }
     }
