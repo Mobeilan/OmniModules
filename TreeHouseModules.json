@@ -21,11 +21,11 @@
       "InternalName": "AutoRollLeaveModule",
       "Author": "Mobeilan",
       "RepositoryURL": "https://github.com/Mobeilan/OmniModules",
-      "Version": "1.0.0.0",
+      "Version": "1.0.1.0",
       "ApiVersion": 1,
       "MinimumOmniVersion": "1.1.8.2",
-      "File": "Modules/AutoRollLeave/1.0.0.0/AutoRollLeaveModule.dll",
-      "Sha256": "09E2B3BF20EB06BDF6B16985B7AB1F632E6907F5F556EC02B35EC49D840480EA",
+      "File": "Modules/AutoRollLeave/1.0.1.0/AutoRollLeaveModule.dll",
+      "Sha256": "A1C679DB7028A08744916DBDB7CC4EAC04E0312E4AFE563B59E6A3245E8187B7",
       "Localization": {
         "Source": {
           "Title": "自动Roll点与退本",
