@@ -16,6 +16,22 @@
           "Description": "按勾选顺序登录角色，收取已返航的潜水艇并按原航线再次出发。工房内收取、修理和再次出发改为发包，不打开航行面板。显示返航预定时间，启用角色全部返航时在聊天框提醒并支持点击打开界面。队列进行时会临时关闭 YesAlready，结束后恢复。隐藏的角色可在折叠栏恢复。全部结束后可停在当前角色、返回角色选择或关闭游戏。"
         }
       }
+    },
+    {
+      "InternalName": "AutoRollLeaveModule",
+      "Author": "Mobeilan",
+      "RepositoryURL": "https://github.com/Mobeilan/OmniModules",
+      "Version": "1.0.0.0",
+      "ApiVersion": 1,
+      "MinimumOmniVersion": "1.1.8.2",
+      "File": "Modules/AutoRollLeave/1.0.0.0/AutoRollLeaveModule.dll",
+      "Sha256": "09E2B3BF20EB06BDF6B16985B7AB1F632E6907F5F556EC02B35EC49D840480EA",
+      "Localization": {
+        "Source": {
+          "Title": "自动Roll点与退本",
+          "Description": "支持需求、贪婪、放弃与禁用Roll点（手动Roll）四种模式，自动处理掉落物 Roll 点；副本结束后，所有掉落物 Roll 完结算即自动退本，若无箱子或无人开箱则超时兜底退本（默认30秒），Roll 点进行中自动忽略超时避免提前离队。"
+        }
+      }
     }
   ]
 }
