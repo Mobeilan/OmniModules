@@ -32,6 +32,22 @@
           "Description": "支持需求、贪婪、放弃与禁用Roll点（手动Roll）四种模式，自动处理掉落物 Roll 点；副本结束后，所有掉落物 Roll 完结算即自动退本，若无箱子或无人开箱则超时兜底退本（默认30秒），Roll 点进行中自动忽略超时避免提前离队。"
         }
       }
+    },
+    {
+      "InternalName": "FishLogExportModule",
+      "Author": "Mobeilan",
+      "RepositoryURL": "https://github.com/Mobeilan/OmniModules",
+      "Version": "1.0.0.0",
+      "ApiVersion": 1,
+      "MinimumOmniVersion": "1.1.8.2",
+      "File": "Modules/FishLogExport/1.0.0.0/FishLogExportModule.dll",
+      "Sha256": "E2E4CCF1C9B950FC379A5A09BF42830D0B8C1B0F9111FBE8A0C8FBB6B61B2509",
+      "Localization": {
+        "Source": {
+          "Title": "鱼糕钓鱼笔记导出",
+          "Description": "直接从游戏内存读取当前角色的钓鱼与刺鱼图鉴，导出兼容鱼糕 V2（fish.ffmomola.com）导入格式的新 JSON 文件。默认导出到桌面，每次生成带时间戳的新文件，不修改旧文件；可选只读参考已有导出文件以保留置顶与闹钟。"
+        }
+      }
     }
   ]
 }
